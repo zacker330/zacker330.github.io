@@ -2,7 +2,7 @@
 title: "What Should a Small Software Company Automate First?"
 description: "Use API key management to weigh how often an ops task comes up, how much time it takes, and what delays cost the business."
 date: 2026-12-20
-draft: true
+draft: false
 tags: [DevOps, Automation]
 ---
 

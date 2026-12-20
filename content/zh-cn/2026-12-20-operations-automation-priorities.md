@@ -2,7 +2,7 @@
 title: "小型软件公司，哪些运维工作值得自动化？"
 description: "以 AI 服务的 API Key 管理为例，从操作的必要性、单次耗时和发生频次出发，判断哪些运维工作值得优先自动化。"
 date: 2026-12-20
-draft: true
+draft: false
 tags: [运维, 自动化]
 ---
 
